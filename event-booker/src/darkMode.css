@@ -1,0 +1,271 @@
+/* Dark Mode Styles */
+
+html.dark-mode,
+[data-theme="dark"] {
+  --bg-primary: #1a1a2e;
+  --bg-secondary: #16213e;
+  --bg-tertiary: #0f3460;
+  --text-primary: #eaeaea;
+  --text-secondary: #b0b0b0;
+  --accent: #a78bfa;
+  --border-color: #404060;
+  --card-bg: #233860;
+}
+
+/* Root and Body */
+html.dark-mode body,
+[data-theme="dark"] body {
+  background: #1a1a2e;
+  color: #eaeaea;
+}
+
+html.dark-mode,
+[data-theme="dark"] {
+  background: #1a1a2e;
+}
+
+/* Header */
+html.dark-mode .header,
+[data-theme="dark"] .header {
+  background: rgba(15, 23, 42, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+html.dark-mode .logo h1,
+[data-theme="dark"] .logo h1 {
+  color: #a78bfa;
+}
+
+html.dark-mode .nav a,
+html.dark-mode .bookings-link,
+[data-theme="dark"] .nav a,
+[data-theme="dark"] .bookings-link {
+  color: #eaeaea;
+}
+
+html.dark-mode .nav a:hover,
+html.dark-mode .bookings-link:hover,
+[data-theme="dark"] .nav a:hover,
+[data-theme="dark"] .bookings-link:hover {
+  color: #a78bfa;
+}
+
+html.dark-mode .dark-mode-toggle,
+[data-theme="dark"] .dark-mode-toggle {
+  background: rgba(167, 139, 250, 0.1);
+}
+
+html.dark-mode .dark-mode-toggle:hover,
+[data-theme="dark"] .dark-mode-toggle:hover {
+  background: rgba(167, 139, 250, 0.2);
+}
+
+/* Email Prompt Modal */
+html.dark-mode .email-prompt-overlay,
+[data-theme="dark"] .email-prompt-overlay {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+html.dark-mode .email-prompt-modal,
+[data-theme="dark"] .email-prompt-modal {
+  background: #233860;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+html.dark-mode .email-prompt-modal h2,
+[data-theme="dark"] .email-prompt-modal h2 {
+  color: #eaeaea;
+}
+
+html.dark-mode .email-prompt-modal p,
+[data-theme="dark"] .email-prompt-modal p {
+  color: #b0b0b0;
+}
+
+html.dark-mode .email-input,
+[data-theme="dark"] .email-input {
+  background: #0f3460;
+  color: #eaeaea;
+  border-color: #404060;
+}
+
+html.dark-mode .email-input:focus,
+[data-theme="dark"] .email-input:focus {
+  border-color: #a78bfa;
+}
+
+/* Event List */
+html.dark-mode .events-heading,
+[data-theme="dark"] .events-heading {
+  color: #eaeaea;
+}
+
+/* Event Cards */
+html.dark-mode .event-card,
+[data-theme="dark"] .event-card {
+  background: #233860;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+html.dark-mode .event-title,
+[data-theme="dark"] .event-title {
+  color: #eaeaea;
+}
+
+html.dark-mode .event-description,
+[data-theme="dark"] .event-description {
+  color: #b0b0b0;
+}
+
+html.dark-mode .event-details,
+[data-theme="dark"] .event-details {
+  border-bottom-color: #404060;
+}
+
+html.dark-mode .detail-item,
+[data-theme="dark"] .detail-item {
+  color: #b0b0b0;
+}
+
+html.dark-mode .tickets,
+[data-theme="dark"] .tickets {
+  color: #b0b0b0;
+}
+
+html.dark-mode .book-btn,
+[data-theme="dark"] .book-btn {
+  background: #667eea;
+}
+
+html.dark-mode .book-btn:hover:not(.disabled),
+[data-theme="dark"] .book-btn:hover:not(.disabled) {
+  background: #a78bfa;
+}
+
+html.dark-mode .book-btn.disabled,
+[data-theme="dark"] .book-btn.disabled {
+  background: #555;
+}
+
+/* Booking Modal */
+html.dark-mode .modal-overlay,
+[data-theme="dark"] .modal-overlay {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+html.dark-mode .modal-content,
+[data-theme="dark"] .modal-content {
+  background: #233860;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+html.dark-mode .close-btn,
+[data-theme="dark"] .close-btn {
+  color: #b0b0b0;
+}
+
+html.dark-mode .close-btn:hover,
+[data-theme="dark"] .close-btn:hover {
+  color: #eaeaea;
+}
+
+html.dark-mode .modal-content h2,
+[data-theme="dark"] .modal-content h2 {
+  color: #eaeaea;
+}
+
+html.dark-mode .error-message,
+[data-theme="dark"] .error-message {
+  background: rgba(198, 51, 51, 0.2);
+  color: #ff6b6b;
+}
+
+html.dark-mode .form-group label,
+[data-theme="dark"] .form-group label {
+  color: #eaeaea;
+}
+
+html.dark-mode .form-group input,
+[data-theme="dark"] .form-group input {
+  background: #0f3460;
+  color: #eaeaea;
+  border-color: #404060;
+}
+
+html.dark-mode .form-group input:focus,
+[data-theme="dark"] .form-group input:focus {
+  border-color: #a78bfa;
+}
+
+html.dark-mode .form-group small,
+[data-theme="dark"] .form-group small {
+  color: #b0b0b0;
+}
+
+html.dark-mode .ticket-selector button,
+[data-theme="dark"] .ticket-selector button {
+  background: #0f3460;
+  border-color: #404060;
+  color: #a78bfa;
+}
+
+html.dark-mode .price-summary,
+[data-theme="dark"] .price-summary {
+  background: #0f3460;
+  border-color: #404060;
+}
+
+html.dark-mode .summary-row,
+[data-theme="dark"] .summary-row {
+  color: #eaeaea;
+}
+
+/* My Bookings Modal */
+html.dark-mode .my-bookings-modal,
+[data-theme="dark"] .my-bookings-modal {
+  background: #233860;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+html.dark-mode .my-bookings-modal h2,
+[data-theme="dark"] .my-bookings-modal h2 {
+  color: #eaeaea;
+}
+
+html.dark-mode .my-bookings-modal p,
+[data-theme="dark"] .my-bookings-modal p {
+  color: #b0b0b0;
+}
+
+html.dark-mode .my-bookings-modal input,
+[data-theme="dark"] .my-bookings-modal input {
+  background: #0f3460;
+  color: #eaeaea;
+  border-color: #404060;
+}
+
+html.dark-mode .my-bookings-modal input:focus,
+[data-theme="dark"] .my-bookings-modal input:focus {
+  border-color: #a78bfa;
+}
+
+html.dark-mode .booking-item,
+[data-theme="dark"] .booking-item {
+  background: #0f3460;
+  border-left-color: #a78bfa;
+}
+
+html.dark-mode .booking-header h3,
+[data-theme="dark"] .booking-header h3 {
+  color: #eaeaea;
+}
+
+html.dark-mode .booking-details,
+[data-theme="dark"] .booking-details {
+  color: #b0b0b0;
+}
+
+html.dark-mode .no-bookings,
+[data-theme="dark"] .no-bookings {
+  color: #666;
+}

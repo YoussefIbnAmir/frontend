@@ -1,0 +1,32 @@
+.event-list-container {
+  width: 100%;
+}
+
+.events-heading {
+  color: #333;
+  font-size: 32px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+html.dark-mode .events-heading,
+[data-theme="dark"] .events-heading {
+  color: #eaeaea;
+}
+
+.event-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .event-list {
+    grid-template-columns: 1fr;
+  }
+
+  .events-heading {
+    font-size: 24px;
+  }
+}

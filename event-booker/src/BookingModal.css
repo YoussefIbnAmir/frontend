@@ -1,0 +1,410 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  max-height: 90vh;
+  overflow-y: auto;
+  transition: background 0.3s, color 0.3s;
+}
+
+html.dark-mode .modal-content,
+[data-theme="dark"] .modal-content {
+  background: #233860;
+  color: #eaeaea;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+  transition: color 0.3s;
+}
+
+html.dark-mode .close-btn,
+[data-theme="dark"] .close-btn {
+  color: #b0b0b0;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+
+html.dark-mode .close-btn:hover,
+[data-theme="dark"] .close-btn:hover {
+  color: #eaeaea;
+}
+
+.modal-content h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+  font-size: 22px;
+}
+
+html.dark-mode .modal-content h2,
+[data-theme="dark"] .modal-content h2 {
+  color: #eaeaea;
+}
+
+.error-message {
+  background: #fee;
+  color: #c33;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+html.dark-mode .form-group label,
+[data-theme="dark"] .form-group label {
+  color: #eaeaea;
+}
+
+.ticket-type-selector {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.ticket-type-btn {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 12px;
+}
+
+.ticket-type-btn.platinum {
+  border-color: #a78bfa;
+}
+
+.ticket-type-btn.gold {
+  border-color: #fbbf24;
+}
+
+.ticket-type-btn.silver {
+  border-color: #d1d5db;
+}
+
+.ticket-type-btn.selected {
+  border-width: 3px;
+  background: rgba(102, 126, 234, 0.1);
+}
+
+.ticket-type-btn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: #f5f5f5;
+}
+
+html.dark-mode .ticket-type-btn,
+[data-theme="dark"] .ticket-type-btn {
+  background: #1a2540;
+  color: #eaeaea;
+  border-color: #404060;
+}
+
+html.dark-mode .ticket-type-btn.disabled,
+[data-theme="dark"] .ticket-type-btn.disabled {
+  background: #111a2e;
+}
+
+/* Payment Method Selector */
+.payment-method-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.payment-btn {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.payment-btn.cash {
+  border-color: #10b981;
+}
+
+.payment-btn.creditcard {
+  border-color: #3b82f6;
+}
+
+.payment-btn.selected {
+  border-width: 3px;
+  background: rgba(102, 126, 234, 0.1);
+}
+
+html.dark-mode .payment-btn,
+[data-theme="dark"] .payment-btn {
+  background: #1a2540;
+  color: #eaeaea;
+  border-color: #404060;
+}
+
+html.dark-mode .payment-btn.selected,
+[data-theme="dark"] .payment-btn.selected {
+  border-color: #667eea;
+  background: rgba(102, 126, 234, 0.2);
+}
+
+.type-name {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.type-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 4px;
+}
+
+.type-available {
+  font-size: 10px;
+  color: #666;
+}
+
+html.dark-mode .type-available,
+[data-theme="dark"] .type-available {
+  color: #b0b0b0;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+  background: white;
+  color: #333;
+}
+
+html.dark-mode .form-group input,
+[data-theme="dark"] .form-group input {
+  background: #1a2540;
+  color: #eaeaea;
+  border-color: #404060;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.price-summary {
+  background: #f5f5f5;
+  padding: 15px;
+  border-radius: 6px;
+  margin: 20px 0;
+}
+
+html.dark-mode .price-summary,
+[data-theme="dark"] .price-summary {
+  background: #1a2540;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 14px;
+}
+
+html.dark-mode .summary-row,
+[data-theme="dark"] .summary-row {
+  color: #eaeaea;
+}
+
+.summary-row.total {
+  font-weight: 700;
+  font-size: 16px;
+  color: #667eea;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+  margin-bottom: 0;
+}
+
+html.dark-mode .summary-row.total,
+[data-theme="dark"] .summary-row.total {
+  border-top-color: #404060;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 10px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: #5568d3;
+}
+
+.submit-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+html.dark-mode .submit-btn:disabled,
+[data-theme="dark"] .submit-btn:disabled {
+  background: #555;
+}
+
+/* Credit Card Form */
+.credit-card-form {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 2px solid #e0e0e0;
+}
+
+html.dark-mode .credit-card-form,
+[data-theme="dark"] .credit-card-form {
+  background: #1a2540;
+  border-color: #404060;
+}
+
+.credit-card-form h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 16px;
+}
+
+html.dark-mode .credit-card-form h3,
+[data-theme="dark"] .credit-card-form h3 {
+  color: #eaeaea;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-group small {
+  display: block;
+  margin-top: 5px;
+  color: #666;
+  font-size: 12px;
+}
+
+.ticket-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ticket-selector button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  color: #667eea;
+  transition: all 0.3s;
+}
+
+.ticket-selector button:hover {
+  background: #f5f5f5;
+  border-color: #667eea;
+}
+
+.ticket-selector input {
+  flex: 1;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.price-summary {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 6px;
+  margin: 20px 0;
+  border: 1px solid #eee;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.summary-row.total {
+  color: #667eea;
+  font-size: 18px;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .modal-content {
+    padding: 20px;
+  }
+
+  .modal-content h2 {
+    font-size: 18px;
+  }
+}
